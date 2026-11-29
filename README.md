@@ -36,6 +36,7 @@ AutoHedge is built to be the world's most powerful autonomous agent hedge fund. 
 | Venue      | Status        | Notes                    |
 |-----------|----------------|--------------------------|
 | Solana    | Supported      | Full autonomous trading  |
+
 | Coinbase  | Coming soon    | In development           |
 | Other CEX | Roadmap        | Planned expansion        |
 
